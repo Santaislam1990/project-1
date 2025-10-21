@@ -1,0 +1,81 @@
+/*=============== Contact Page Here ===============*/
+.contact-section{
+    overflow: hidden;
+    .contact-left{
+        border-bottom: 1px solid var(--border-color);
+        padding: 20px 0;
+        .contact-icon{
+            margin-right: 15px;
+        }
+        .contact-content{
+            h6{
+                text-transform: uppercase;
+                margin-bottom:5px;
+            }
+            p{
+                line-height: 25px;
+                a{
+                    color: var(--text);
+                }
+            }
+        }
+    }
+}
+.contact-right{
+    .ratting{
+        margin-bottom: 20px;
+        h6{
+            margin-bottom: 0;
+            color: var(--text);
+            font-size: 16px;
+            font-weight: 600;
+            margin-right: 10px;
+        }
+        ul{
+            @include flex;
+            i{
+                color: var(--theme);
+            }
+        }
+    }
+    .form-clt{
+     input{
+         width: 100%;
+         outline: none;
+         border-radius: 5px;
+         border: none;
+         padding: 14px 15px;
+         border: 1px solid var(--border-color);
+         color: var(--black);
+         background-color: var(--white);
+     }
+  }
+  .form-clt-big{
+     textarea{
+         padding: 14px 15px 100px;
+         width: 100%;
+         outline: none;
+         border-radius: 5px;
+         border: none;
+         border: 1px solid var(--border-color);
+         color: var(--black);
+         background-color: var(--white);
+     }
+   }
+   .button-contact{
+     text-align: right;
+     .cmn--btn {
+         font-weight: 500;
+      }
+   }
+}
+.map-section{
+    overflow: hidden;
+    .googpemap{
+        iframe {
+            width: 100%;
+            height: 650px;
+        }
+    }
+}
+/*=============== Contact Page End ===============*/

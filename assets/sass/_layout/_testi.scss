@@ -1,0 +1,103 @@
+.testimonial-section{
+  .sub__tittle h6::before {
+    
+    top: 13px;
+    left: 209px;
+  }
+    
+    .testi-card{
+        .testi-items{
+            background-color: var(--theme);
+            padding: 37px 30px 33px 35px;
+            border-radius: 5px;
+            border:5px solid var(--black-color);
+            .testi-inform {
+                .testi-content{
+                    h5{
+                       text-transform: uppercase;
+                       color:var(--white);
+                      @include breakpoint(max-xl){
+                        font-size: 16px;
+                        line-height: 20px;
+                    }
+                    }
+                    
+                }
+            }
+            .testi-images{
+                img{
+                  border-radius: 100%;
+                  border:5px solid var(--white);
+                }
+                  
+              }
+        }
+        .test-bg-image{
+            position: absolute;
+            right:0;
+            bottom: 0;
+            img {
+                transition: all 0.5s ease;
+                width: 100% !important;
+                border-radius: 5px;
+              }
+        }
+        &:hover  .test-bg-image img {
+            filter: brightness(0) invert(1) drop-shadow(2px 4px 6px var(--black, #000));
+          }
+          &::after {
+            position: absolute;
+            left: 6px;
+            top: -6px;
+            width: 91%;
+            height: 6px;
+            content: "";
+            background-color: var(--theme-2);
+            border-radius: 8px 8px 0 0;
+          }
+    }
+    
+}
+.testi-section-2{
+  .testi-items{
+    .quots-2{
+      width:60px;
+      height:60px;
+       line-height: 60px;
+      background-color: var(--white);
+      text-align: center;
+    }
+    .testi-image{
+        position: relative;
+        border-radius: 50%;
+        transition: all 500ms ease;
+        img {
+          transition: all 500ms ease;
+          position: relative;
+          z-index: 2;
+          width: 106px !important;
+          height: 106px;
+          border-radius: 50%;
+          }
+          &:before {
+          position: absolute;
+          content: "";
+          right: -13px;
+          width: 106px;
+           height: 106px;
+          line-height: 106px;
+          border-radius: 160px 160px 160px 160px;
+          border: 1px dashed #fff;
+
+        }
+        
+    }
+    &:hover .testi-image img {
+      box-shadow: 0px 0px 1px 3px rgb(255,255,255,.9);
+    }
+      }
+     
+  }
+ 
+
+

@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Federo&display=swap");
+/*CSS Table Of Content Starts Here*/
+
+/*============================================ 
+# Template Name: Marijuana
+# Version: 1.0
+# Date: 00/00/2023
+# Author: gramentheme
+# Author URI: .....
+# Description: Marijuana - Medicine HTML Templates
+============================================*/
+
+/*======== Scss Compiles =========
+# mixin
+# variables
+# Typography
+# button 
+# animation
+# banner
+# blog
+# header
+# section
+# footer
+============================================*/
+
+/*CSS Table Of Content Ends Here*/
+
+//>> Abs <<//	
+    @import "_abstracts/_mixins";
+    //>> Abstracts / mixins <<//	
+    @import "_abstracts/_variables";
+    //>> Abstracts / variables <<//
+//>> Abs <<//	
+
+//>> Base <<//
+    @import "_base/_typography";
+    //>> Base / typography <<//
+    @import "_base/_responsive";
+    //>> Base / _responsive <<//
+//>> Base <<//
+
+//>> Components <<//
+@import "_components/_buttons";
+//>> Conponents / buttons <<//
+//>> Components <<//
+ 
+//>> Layout <<//
+    @import "_layout/_header";
+    //>> Layout / header <<//
+    @import "_layout/_banner";
+    //>> Layout / banner <<//
+    @import "_layout/_animation";
+    //>> Layout / _animation <<//
+    @import "_layout/_section";
+    //>> Layout /service <<//
+    @import "_layout/_blog";
+    //>> Layout /_happy <<//
+    @import "_layout/_testi";
+    //>> Layout /_testi <<//
+    @import "_layout/_choose";
+    //>> Layout /_choose <<//
+    @import "_layout/_contact";
+    //>> Layout /_contact <<//
+    @import "_layout/_appoinment";
+    //>> Layout /_appoinment <<//
+    @import "_layout/_shop";
+    //>> Layout /_shop <<//
+    @import "_layout/_counter";
+    //>> Layout /_counter <<//
+    @import "_layout/_footer";
+    //>> Layout /_footer <<//
+//>> Layout <<//
+
+

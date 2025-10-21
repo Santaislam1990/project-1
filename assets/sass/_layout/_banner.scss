@@ -1,0 +1,147 @@
+.hero-section{
+    background: linear-gradient(90deg,  rgb(11, 4, 131) 30%, rgb(60, 127, 255, .7) 100%);
+    .hero-items{
+        padding: 200px 0 170px;
+        position: relative;
+        @include breakpoint(max-xl){
+            padding: 200px 0 80px;
+        }
+        @include breakpoint(max-xl){
+            padding: 180px 0 90px;
+        }
+        @include breakpoint(max-md){
+            padding: 160px 0 80px;
+        }
+        .hero-content{
+            z-index: 9;
+            .sub-title{
+                svg:not(:last-child) {
+                    margin-right: 10px;
+                }
+                svg:nth-child(2) {
+                    margin-left: 10px;
+                }
+            }
+           h1{
+            color:var(--white);
+            span{
+                background: radial-gradient(42.24% 2817.5% at 52.45% 54.17%, rgba(231, 16, 205, 8.95) 0%, #3c7fff 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+    
+            
+           }
+            
+        }
+        .hero-image {
+            z-index: 9;
+           max-width: 400px;
+          margin: 0 auto;
+        }
+    }
+    
+    .h__left{
+        position: absolute;
+        top:60px;
+        left: 0;
+       opacity: 0.5;
+       animation: updown 2s linear infinite;
+    }
+    .h-shap-1{
+        position: absolute;
+        top:50px;
+        right: 50%;
+       opacity: 0.5;
+       animation: Shapeleft 2s linear infinite alternate;
+    }
+    .h-shap-3{
+        position: absolute;
+        bottom:50px;
+        left: 30%;
+        animation: Shapeleft 5s linear infinite alternate;
+        @include breakpoint(max-lg){
+            display: none;
+        }
+    }
+    .h-shap-4{
+        position: absolute;
+        bottom: 0;
+        right:0;
+        width: 279px;
+        height: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        animation: service_hexagon_2 15s linear infinite;
+        @include breakpoint(max-xl){
+            display: none;
+        }
+    }
+}
+    
+    
+
+
+    
+
+.hero-section-two {
+    background: linear-gradient(90deg,  rgb(11, 4, 131) 30%, rgb(204, 51, 153, .7) 100%);
+    width: 100%;
+   .hero-image-2{
+    img{
+        width:100%;
+       object-fit: contain;
+   }
+   } 
+    .h-left{
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        animation: Shapeleft 2slinear infinite alternate;
+        @include breakpoint(max-xl){
+            display: none;
+        }
+    }
+        .banner-shape-image{
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            display: flex;
+            animation: rotated-style 17s linear infinite;
+            max-width:600px;
+            opacity: .6;
+            @include breakpoint(max-lg){
+                display: none;
+            }
+            }
+
+
+   }
+
+.page-header{
+    background-image:url(../../assets/images/banner/page-header.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 150px 0;
+    ul li a:hover {
+        color:var(--theme-2);
+     }
+  }
+    
+    .h-shap-left{
+        position: absolute;
+        bottom: 0;
+        left:20px;
+        @include breakpoint(max-sm){
+            display: none;
+        }
+    }
+    
+
+

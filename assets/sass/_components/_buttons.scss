@@ -1,0 +1,108 @@
+//>>>>> Component Button Here <<<<<//
+.theme-btn {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: transparent;
+  color: var(--black);
+  font-size: 18px;
+  line-height: 60px;
+  font-weight: 500;
+  text-transform: capitalize;
+  -webkit-transition: all 0.3s linear;
+  -o-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+  z-index: 2;
+}
+
+.theme-btn:before {
+  position: absolute;
+  top: 110px;
+  left: -50px;
+  right: -50px;
+  height: 170px;
+  content: "";
+  background:var(--theme-2);
+  -webkit-transform: translateY(-50px);
+  transform: translateY(-50px);
+  border-radius: 50%;
+  transition-duration: 800ms;
+  z-index: 1;
+}
+
+.theme-btn:hover:before {
+  top: 0%;
+  left: -70px;
+  right: -70px;
+}
+
+.theme-btn:after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  bottom: 0px;
+  right: 0px;
+  border-radius: 0px;
+  background-color: #ffffff;
+  opacity: 1;
+  transform: scaleX(1.0);
+  transition-duration: 800ms;
+  z-index: -1;
+}
+
+.theme-btn:hover:after {
+  transform: scaleX(0);
+  transition-duration: 1500ms;
+}
+
+.theme-btn .text {
+  position: relative;
+  z-index: 1;
+ 
+}
+
+.theme-btn:hover,
+.theme-btn:focus {
+  color: #ffffff;
+}
+
+ 
+ .btn-one:after {
+  background-color: var(--theme-2);
+}
+.btn-one .text {
+  position: relative;
+  z-index: 1;
+  color:#fff;
+}
+.btn-one:before {
+  background:var(--theme);
+}
+.reply{
+  padding: 24px 20px;
+}
+
+//>>>>> Component Button end <<<<<//
+
+.cmn--btn {
+  border-radius: 10px;
+  padding: 13px 30px 14px;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--white-color);
+  text-transform: capitalize;
+  background: linear-gradient(90deg, rgb(0, 215, 255) 0%, rgb(0, 215, 255) 30%, rgb(67, 58, 193) 100%);
+  display: inline-block;
+ 
+}
+
+    
+  
+  
+ 
+
+
+

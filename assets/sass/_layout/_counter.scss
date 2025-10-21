@@ -1,0 +1,53 @@
+
+/*========== Counter Section Start  ==========*/
+/*========== Counter Section Start  ==========*/
+
+.counter-wrap {
+    .counter-items{
+      position: relative;
+      .counter-content {
+        padding: 30px 30px 30px 80px;
+        text-align: center;
+        margin-top: 30px;
+        .iconbox {
+          width: 60px;
+          height: 96px;
+          line-height: 110px;
+          background-color: var(--theme);
+          color: var(--white);
+          position: absolute;
+          left:15px;
+          top: 0;
+      }
+        
+        .odometer {
+          font-size: 56px;
+          font-weight: 600;
+          font-family: "Inter", sans-serif;
+          line-height: 120%;
+          color:var(--theme-2);
+          @include breakpoint(max-lg){
+            font-size: 48px;
+            }
+        }
+        .added {
+          font-size: 56px;
+          font-weight: 600;
+          font-family: "Inter", sans-serif;
+          line-height: 120%;
+          color:var(--theme-2);
+          span{
+            color:#000;
+          }
+          @include breakpoint(max-lg){
+            font-size: 48px;
+            }
+        }
+        .inter{
+          color:#666666;
+          
+        }
+     } 
+  
+  }
+}
